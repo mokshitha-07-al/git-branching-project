@@ -1,2 +1,2 @@
 def greet():
-    return "Hello with logging"
+    return "Hello with validation"
