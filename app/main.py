@@ -1,2 +1,2 @@
 def greet():
-    return "Hello from main branch"
+    return "Hello with logging and validation"
